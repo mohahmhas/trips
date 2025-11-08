@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090887998311",
+    "project_id": "tripmanager-5fb57",
+    "storage_bucket": "tripmanager-5fb57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090887998311:android:f6ab837b8174fc410dadc2",
+        "android_client_info": {
+          "package_name": "com.example.mohamed_hassan_trips"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSvk4WGuYU3B-op6RbydXB3OdXDJ4oBNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
